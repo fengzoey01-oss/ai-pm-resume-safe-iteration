@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI PM简历安全改写"
+  short_description: "另存版本、合并来源、控制背调风险的 AI PM 简历改写"
+  default_prompt: "Use $ai-pm-resume-safe-iteration to revise my AI PM resume, save a new version, and keep risky claims back-check-safe."
